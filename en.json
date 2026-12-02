@@ -1,0 +1,268 @@
+{
+  "loading": "Loading...",
+  "loadingPhysics": "Loading physics...",
+  "loadingWorld": "Building the island...",
+  "bootFailed": "Startup failed:",
+  "clickToPlay": "Click to play",
+  "paused": "Paused",
+  "resume": "Resume",
+  "controlsTitle": "Controls",
+  "controls": [
+    ["WASD", "Move"],
+    ["Mouse", "Look"],
+    ["Shift", "Sprint"],
+    ["Space", "Jump"],
+    ["E / click", "Gather / strike"],
+    ["Right click", "Shield (block)"],
+    ["Tab", "Backpack (inventory & crafting)"],
+    ["1-8", "Use / place / equip from the hotbar"],
+    ["R", "Sleep (at night, near a fire)"],
+    ["B", "Notebook: structures & recipes"],
+    ["H", "Help: recipes & materials"],
+    ["J", "Objectives & progress (XP)"],
+    ["Esc", "Cancel / close — pauses only when nothing else is open"],
+    ["F3", "Physics debug (dev)"]
+  ],
+  "day": "Day",
+
+  "keys": {
+    "click": "click"
+  },
+
+  "compass": ["N", "NE", "E", "SE", "S", "SW", "W", "NW"],
+
+  "stats": {
+    "health": "Health",
+    "hunger": "Hunger",
+    "thirst": "Thirst",
+    "energy": "Energy"
+  },
+
+  "chips": {
+    "regen": "Recovering",
+    "hungry": "Hungry",
+    "thirsty": "Thirsty",
+    "tired": "Exhausted",
+    "night": "Night",
+    "fire": "In firelight",
+    "armor": "Armored"
+  },
+
+  "items": {
+    "log": "Log",
+    "stick": "Stick",
+    "stone": "Stone",
+    "berries": "Berries",
+    "fiber": "Fiber",
+    "rope": "Rope",
+    "axe_stone": "Stone axe",
+    "campfire_kit": "Campfire",
+    "container_empty": "Container",
+    "container_water": "Container of water",
+    "container_boiled": "Boiled water",
+    "meat_raw": "Raw meat",
+    "meat_cooked": "Cooked meat",
+    "hide": "Hide",
+    "club_wood": "Club",
+    "bow_wood": "Wooden bow",
+    "arrow": "Arrow",
+    "bandage": "Bandage",
+    "hide_vest": "Hide vest",
+    "hide_helmet": "Hide helmet",
+    "knife_stone": "Stone knife",
+    "torch": "Torch",
+    "shield_wood": "Wooden shield"
+  },
+
+  "animals": {
+    "rabbit": "Rabbit",
+    "deer": "Deer",
+    "boar": "Boar",
+    "wolf": "Wolf"
+  },
+
+  "hollow": "Hollow One",
+
+  "prompts": {
+    "tree": "Chop the tree",
+    "rock": "Break the rock",
+    "bush": "Forage the bush",
+    "drink": "Drink water (risk of sickness)",
+    "fill": "Fill the container",
+    "boil": "Boil the water",
+    "cook": "Cook the meat",
+    "attack": "Strike:",
+    "campfire": "Campfire",
+    "sleep": "R — Sleep until morning",
+    "place": "E/click — Place · Q — Cancel",
+    "need": "You need:",
+    "doorOpen": "Open the door",
+    "doorClose": "Close the door",
+    "chest": "Open the storage chest",
+    "bed": "Set respawn point",
+    "demolish": "X — Demolish",
+    "repair": "Repair (1 Log)",
+    "arrows": "Arrows",
+    "shoot": "click — shoot",
+    "hold": "Hold:"
+  },
+
+  "quests": {
+    "title": "Objectives",
+    "level": "Level",
+    "active": "Active",
+    "completed": "Completed",
+    "perks": "Level bonuses",
+    "perkDamage": "damage",
+    "perkStamina": "sprint fatigue",
+    "questDone": "Objective:",
+    "levelUp": "Level",
+    "closeHint": "J — close",
+    "defs": {
+      "lumber1": { "title": "Lumberjack", "desc": "Chop down 10 trees" },
+      "lumber2": { "title": "Lumberjack II", "desc": "Chop down 50 trees" },
+      "lumber3": { "title": "Lumberjack III", "desc": "Chop down 100 trees" },
+      "miner1": { "title": "Quarrier", "desc": "Break 25 rocks" },
+      "gather1": { "title": "Forager", "desc": "Forage 30 bushes" },
+      "collect1": { "title": "Collector", "desc": "Gather 200 items" },
+      "builder1": { "title": "Builder", "desc": "Build 10 pieces" },
+      "crafter1": { "title": "Craftsman", "desc": "Craft 10 items in the Backpack" },
+      "cook1": { "title": "Cook", "desc": "Cook 5 pieces of meat" },
+      "fire1": { "title": "Firekeeper", "desc": "Light 3 campfires" },
+      "hunter1": { "title": "Hunter", "desc": "Kill 5 animals" },
+      "wolf1": { "title": "Wolfslayer", "desc": "Kill 3 wolves" },
+      "hollow1": { "title": "The First Light", "desc": "Bring down a Hollow One" },
+      "survive1": { "title": "Survivor", "desc": "Reach Day 3" },
+      "survive2": { "title": "Veteran", "desc": "Reach Day 7" },
+      "survive3": { "title": "Islander", "desc": "Reach Day 15" }
+    }
+  },
+
+  "menu": {
+    "subtitle": "An island that exists on no map",
+    "continue": "Continue",
+    "newGame": "New game",
+    "settings": "Settings",
+    "mainMenu": "Main menu",
+    "introLines": [
+      "The Nereid went down in ten minutes.",
+      "The compass had been spinning wild before we struck — the captain swore there was nothing out here. No island on any chart.",
+      "And yet you woke on a beach. Alone.",
+      "High on the mountain, a red light is still blinking."
+    ],
+    "introContinue": "click to continue",
+    "death": "You died",
+    "deathSurvived": "You made it to Day",
+    "respawn": "Wake on the beach",
+    "sensitivity": "Mouse sensitivity",
+    "fov": "Field of view (FOV)",
+    "shadows": "Shadows",
+    "resolution": "Resolution",
+    "resolutionLow": "Low (faster)",
+    "resolutionNormal": "Normal",
+    "volume": "Volume",
+    "language": "Language",
+    "languageAuto": "Automatic (browser)",
+    "close": "Close"
+  },
+
+  "saves": {
+    "title": "Saves",
+    "slot": "Slot",
+    "autoLabel": "(auto)",
+    "empty": "empty",
+    "save": "Save",
+    "load": "Load",
+    "del": "Delete",
+    "newGame": "New game",
+    "confirmNew": "Start a new game? Anything unsaved will be lost.",
+    "confirmLoad": "Load this save? Anything unsaved will be lost.",
+    "saved": "Saved.",
+    "autoSaved": "Auto-saved.",
+    "saveFailed": "Save failed (storage full?).",
+    "day": "Day"
+  },
+
+  "chest": {
+    "title": "Storage",
+    "inventory": "Backpack",
+    "hint": "click — move stack · E/Esc — close",
+    "empty": "(empty)"
+  },
+
+  "build": {
+    "title": "Notebook",
+    "buildsPage": "Structures",
+    "recipesPage": "Recipes",
+    "recipesHint": "Crafted in the Backpack (Tab) — drop the materials into the circle",
+    "menuHint": "1-9 select · B/Q close",
+    "stairsHint": "Second storey: Foundation → Walls → Floor on top → Stairs alongside",
+    "pieces": {
+      "foundation": "Foundation",
+      "wall": "Wall",
+      "wall_door": "Wall with door",
+      "wall_window": "Wall with window",
+      "roof": "Roof",
+      "floor": "Floor (storey)",
+      "stairs": "Stairs",
+      "chest": "Storage chest",
+      "bed": "Bed"
+    },
+    "ghostControls": "E/click — Build · R — Rotate · Q — Cancel",
+    "cost": "Cost:",
+    "missingMaterials": "Not enough materials",
+    "needsSocket": "Needs a foundation nearby"
+  },
+
+  "help": {
+    "title": "Help",
+    "recipes": "Recipes (Backpack — Tab)",
+    "building": "Building (B)",
+    "sources": "Where materials come from",
+    "sourceLines": [
+      "Bush → Sticks, Berries, Fiber (by hand)",
+      "Rock → Stone (by hand, 3 hits)",
+      "Tree → Logs, Sticks (needs a Stone axe, 4 hits)",
+      "Lake → Drink by hand (risky!) or fill a Container and boil it on a fire",
+      "You strike with whatever you HOLD — equip a weapon/tool from the hotbar (you'll see it in your hand)",
+      "Trees: only fall to an axe held in your hand",
+      "Raw meat → cook it on a fire with E (raw = risk of sickness)",
+      "Wolves at night: they hunt in packs and fear fire",
+      "Sleep: at night beside a fire or a bed, press R",
+      "Hotbar: only food/weapons/placeables — raw materials stay in the backpack (Tab)",
+      "Dropping: in the Backpack, right-click a stack for 1 unit, Shift+right-click for all",
+      "Weapons: press its hotbar key to equip/unequip (otherwise the best one is picked automatically)",
+      "Stone knife: double the hide from animals — hide becomes armor & bandages",
+      "Torch: equip from the hotbar; burns ~2 minutes and frightens the Hollow Ones wherever you go",
+      "Shield: hold right-click facing the enemy — blocks at the cost of energy",
+      "Second storey: Foundation → Walls → Floor on top → Stairs alongside"
+    ],
+    "closeHint": "H — close"
+  },
+
+  "toasts": {
+    "sick": "The water made you sick...",
+    "boiled": "The water boiled — clean!",
+    "cooked": "The meat is cooked!",
+    "kill": "Loot in the backpack",
+    "stalked": "The cicadas went quiet... Something is watching you.",
+    "raid": "The signal grew stronger. They are coming for your base.",
+    "noArrows": "You have no arrows.",
+    "blocked": "You blocked the blow!",
+    "repaired": "Repaired.",
+    "holding": "Holding:",
+    "handsEmpty": "Empty hands.",
+    "morning": "Morning has come.",
+    "spawnSet": "Respawn point set.",
+    "chestNotEmpty": "Empty the storage chest first."
+  },
+
+  "backpack": {
+    "craft": "Craft:",
+    "clickToReturn": "click: put back",
+    "closeHint": "Tab — close backpack",
+    "dropHint": "right-click: drop 1 · Shift+right-click: all"
+  },
+
+  "death": "You blacked out... You wake on the beach."
+}
